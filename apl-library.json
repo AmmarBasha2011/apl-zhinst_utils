@@ -1,0 +1,20 @@
+{
+  "name": "zhinst_utils",
+  "package": "zhinst-utils",
+  "version": "1.0.0",
+  "title": "مكتبة zhinst_utils — مكتبة zhinst للغة APL للغة APL",
+  "description": "مكتبة zhinst للغة APL. كلمات عربية للغة APL تلف حزمة zhinst.",
+  "entry": "zhinst_utils_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "zhinst-utils"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "zhinst_utils"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-zhinst_utils"
+}
